@@ -71,12 +71,12 @@ Lista y visibilidad tomadas de la configuración de la organización (Settings >
 | `CLAUDE_CODE_OAUTH_TOKEN` | Todos los repos | Dev agent (`agents/dev-agent.yml`), Claude review y sync de docs (`agents/docs-sync.yml`) | Token de la suscripción de Claude |
 | `DOCS_SOURCES_READ_TOKEN` | 11 repos (8 de código + 3 `*-docs`) | Sync de docs (lee los repos de código) y dev agent (lee `<proyecto>-docs`) | Fine-grained PAT, Contents: Read-only, sobre los 8 repos de código, `agents` y los 3 `*-docs`. Rotar antes de que expire |
 | `PROMOTE_TOKEN` | 8 repos de código | `automerge-dev` y `promote-dev-to-stg` | PAT o App token: con el `GITHUB_TOKEN` el push a `dev` no dispararía workflows |
-| `GOOGLE_SERVICE_ACCOUNT_KEY` | 3 repos `*-docs` | Espejo de solo lectura en Drive del sync de docs | JSON de la cuenta de servicio `terracore-docs-sync-428@terracore-495322.iam.gserviceaccount.com` (nombre visible sugerido: `docs-projects-sync`), editor de las carpetas `<proyecto>/<proyecto>-docs` en Drive |
+| `GOOGLE_SERVICE_ACCOUNT_KEY` | 3 repos `*-docs` | Espejo de solo lectura en Drive del sync de docs | JSON de la cuenta de servicio `projects-docs-sync@lumina-w.iam.gserviceaccount.com` (proyecto de GCP `lumina-w`), editor de las carpetas `terracore/terracore-docs`, `okroot/okroot-docs` y `luminaw/luminaw-docs` en Drive (verificado 2026-09-23) |
 | `GITLEAKS_LICENSE` | 2 repos (terracore-back, terracore-front) | Job gitleaks de CI | Ver sección arriba |
 
 Eliminado el 2026-09-23: `GH_READ_TOKEN` (solo lo usaba el sync viejo a Drive de terracore-back, retirado en el PR #170).
 
-Incidente 2026-09-23: `GOOGLE_SERVICE_ACCOUNT_KEY` de organización se borró por una indicación errónea (se asumió una copia a nivel de repo en terracore-back que no existía). Hay que recrearlo con el mismo JSON y visibilidad para los 3 repos `*-docs`; sin él, el espejo a Drive se omite y el sync sigue funcionando.
+Incidente 2026-09-23: `GOOGLE_SERVICE_ACCOUNT_KEY` de organización se borró por una indicación errónea. Se recreó el mismo día con una cuenta de servicio nueva en el proyecto de GCP `lumina-w` (`projects-docs-sync`); la cuenta anterior (`terracore-docs-sync-428`, proyecto `terracore-495322`) ya no tiene acceso a las carpetas de Drive.
 
 ---
 *Última actualización: 2026-09-23*
