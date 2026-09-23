@@ -28,7 +28,7 @@ sources:
     branch: main
 
 docs:
-  managed: [context, status, roadmap, product, changelog, checkpoint, design, git-flow, secrets-organizacion]
+  managed: [context, status, roadmap, product, changelog, checkpoint, design, git-flow, secrets-organizacion, dev-agent]
   protected: [business-model]
 
 # Espejo de solo lectura en Google Drive (carpeta luminaw/luminaw-docs), compartida
