@@ -62,20 +62,21 @@ Para no confundirlos: estos viven a nivel de repositorio (verificado
 | terracore-front | `TERRACORE_BACK_DISPATCH_TOKEN` | `repository_dispatch` hacia terracore-back tras publicar imagen |
 | terracore-front | `VITE_API_URL`, `VITE_GOOGLE_OAUTH_CLIENT_ID`, `VITE_WOMPI_PUBLIC_KEY`, `VITE_WOMPI_BASE_URL` | Build args de la imagen en GHCR |
 
-## Secrets referenciados en workflows, nivel sin verificar (2026-09-23)
+## Secrets de organización vigentes (2026-09-23)
 
-Encontrados con `git grep 'secrets\.'` en `.github/` de `origin/dev`. No se pudo confirmar si viven a nivel de repo o de organización (sin `gh` desde este entorno). Confirmar con `gh secret list -R lumina-w/<repo>`.
+Lista y visibilidad tomadas de la configuración de la organización (Settings > Secrets and variables > Actions). Solo nombres, nunca valores.
 
-| Secret | Repos que lo usan | Uso |
-|---|---|---|
-| `CLAUDE_CODE_OAUTH_TOKEN` | terracore-back, terracore-front, terracore-page | `claude.yml` (agente `dev-ft-ready`) y `claude-code-review.yml` |
-| `PROMOTE_TOKEN` | terracore-back, terracore-front, terracore-page | `promote-dev-to-stg.yml` (el `GITHUB_TOKEN` no dispara checks de PR) |
-| `GH_READ_TOKEN` | terracore-back | `docs-sync.yml`: checkout de los 3 repos |
-| `GOOGLE_SERVICE_ACCOUNT_KEY` | terracore-back | `docs-sync.yml`: escritura en Google Drive |
+| Secret | Visibilidad | Lo usa | Notas |
+|---|---|---|---|
+| `CLAUDE_CODE_OAUTH_TOKEN` | Todos los repos | Dev agent (`agents/dev-agent.yml`), Claude review y sync de docs (`agents/docs-sync.yml`) | Token de la suscripción de Claude |
+| `DOCS_SOURCES_READ_TOKEN` | 11 repos (8 de código + 3 `*-docs`) | Sync de docs (lee los repos de código) y dev agent (lee `<proyecto>-docs`) | Fine-grained PAT, Contents: Read-only, sobre los 8 repos de código, `agents` y los 3 `*-docs`. Rotar antes de que expire |
+| `PROMOTE_TOKEN` | 8 repos de código | `automerge-dev` y `promote-dev-to-stg` | PAT o App token: con el `GITHUB_TOKEN` el push a `dev` no dispararía workflows |
+| `GOOGLE_SERVICE_ACCOUNT_KEY` | 3 repos `*-docs` | Espejo de solo lectura en Drive del sync de docs | JSON de la cuenta de servicio `terracore-docs-sync-428@terracore-495322.iam.gserviceaccount.com` (nombre visible sugerido: `docs-projects-sync`), editor de las carpetas `<proyecto>/<proyecto>-docs` en Drive |
+| `GITLEAKS_LICENSE` | 2 repos (terracore-back, terracore-front) | Job gitleaks de CI | Ver sección arriba |
 
-## Secrets que necesita el sync diario de docs (por crear)
+Eliminado el 2026-09-23: `GH_READ_TOKEN` (solo lo usaba el sync viejo a Drive de terracore-back, retirado en el PR #170).
 
-| Secret | Dónde | Uso |
-|---|---|---|
-| `CLAUDE_CODE_OAUTH_TOKEN` | organización `lumina-w` (recomendado, así lo heredan todos los `<proyecto>-docs`) | `claude-code-action` en `docs-daily-sync` |
-| `DOCS_SOURCES_READ_TOKEN` | organización `lumina-w` | Token de solo lectura (fine-grained PAT o GitHub App, permiso `contents: read`) sobre los repos de código de cada proyecto |
+Incidente 2026-09-23: `GOOGLE_SERVICE_ACCOUNT_KEY` de organización se borró por una indicación errónea (se asumió una copia a nivel de repo en terracore-back que no existía). Hay que recrearlo con el mismo JSON y visibilidad para los 3 repos `*-docs`; sin él, el espejo a Drive se omite y el sync sigue funcionando.
+
+---
+*Última actualización: 2026-09-23*
