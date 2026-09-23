@@ -7,7 +7,7 @@ timezone: America/Bogota
 # Repos del proyecto Lúmina W más, como fuente de los docs de toda la
 # organización (git-flow, secrets-organizacion), el resto de repos de lumina-w.
 sources:
-  - repo: blogw-front
+  - repo: blog-w
     branch: dev
   - repo: luminaw-page
     branch: dev
