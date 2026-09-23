@@ -1,0 +1,38 @@
+# Config del sync diario de docs (lumina-w/agents/.github/workflows/docs-sync.yml).
+project: luminaw
+display_name: Lúmina W
+org: lumina-w
+timezone: America/Bogota
+
+# Repos del proyecto Lúmina W más, como fuente de los docs de toda la
+# organización (git-flow, secrets-organizacion), el resto de repos de lumina-w.
+sources:
+  - repo: blogw-front
+    branch: dev
+  # luminaw-page no tiene rama dev ni stg (solo main) al 2026-09-23.
+  - repo: luminaw-page
+    branch: main
+  - repo: terracore-back
+    branch: dev
+  - repo: terracore-front
+    branch: dev
+  - repo: terracore-page
+    branch: dev
+  - repo: okroot-back
+    branch: dev
+  - repo: okroot-front
+    branch: dev
+  - repo: okroot-page
+    branch: dev
+  # Rama de agents no verificada (sin acceso al repo); ajustar si no es main.
+  - repo: agents
+    branch: main
+
+docs:
+  managed: [context, status, roadmap, product, changelog, checkpoint, design, git-flow, secrets-organizacion]
+  protected: [business-model]
+
+# Espejo de solo lectura en Google Drive (carpeta luminaw/luminaw-docs), compartida
+# como editor con terracore-docs-sync-428@terracore-495322.iam.gserviceaccount.com.
+mirror:
+  drive_folder_id: 10lsEL8eiO6Cn8UOawB5ND5sVv1Cdk4lD
