@@ -3,6 +3,8 @@ project: luminaw
 display_name: Lúmina W
 org: lumina-w
 timezone: America/Bogota
+# Auditoría completa semanal (1 = lunes ... 7 = domingo)
+full_audit_weekday: 7
 
 # Repos del proyecto Lúmina W más, como fuente de los docs de toda la
 # organización (git-flow, secrets-organizacion), el resto de repos de lumina-w.
