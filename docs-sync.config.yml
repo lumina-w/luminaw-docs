@@ -25,15 +25,10 @@ sources:
     branch: dev
   - repo: okroot-page
     branch: dev
-  # Rama de agents no verificada (sin acceso al repo); ajustar si no es main.
+  # agents no tiene rama dev: main es su rama por defecto (verificado 2026-09-25).
   - repo: agents
     branch: main
 
 docs:
   managed: [context, status, roadmap, product, changelog, checkpoint, design, git-flow, secrets-organizacion, dev-agent]
   protected: [business-model]
-
-# Espejo de solo lectura en Google Drive (carpeta luminaw/luminaw-docs), compartida
-# como editor con projects-docs-sync@lumina-w.iam.gserviceaccount.com.
-mirror:
-  drive_folder_id: 10lsEL8eiO6Cn8UOawB5ND5sVv1Cdk4lD
