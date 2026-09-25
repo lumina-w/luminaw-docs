@@ -1,7 +1,27 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-09-24
+> Última actualización: 2026-09-25
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-09-25
+
+| Repo | PR | Cambio |
+|---|---|---|
+| blog-w | #24 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| blog-w | #23 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| luminaw-page | #17 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| luminaw-page | #16 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| terracore-back | #193 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| terracore-back | #191 | ci(ci): run commitlint on the ephemeral lumina-w runner |
+| terracore-front | #154 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| terracore-page | #115 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| okroot-back | #48 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| okroot-back | #47 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| okroot-front | #49 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| okroot-page | #36 | ci(ci): run the gh-based workflows on the ephemeral lumina-w runner |
+| okroot-page | #35 | ci(ci): run ci jobs on the ephemeral lumina-w runner |
+| agents | - | docs(docs): point the version notes at v4.7.0 |
+| agents | - | feat(ci): lint dependabot commits without the header length rules |
 
 ## 2026-09-24
 
