@@ -1,43 +1,41 @@
-# Reporte de sync: 2026-09-25 (incremental)
+# Reporte de sync incremental — 2026-09-26
 
 ## Docs actualizados
 
-| Doc | Cambio principal |
+| Doc | Cambio |
 |---|---|
-| `git-flow-2026-09-25.md` | Los 8 repos de código migraron todos sus callers compartidos (y el job propio de `ci.yml`) al runner efímero self-hosted `[self-hosted, build, lumina-w]`; tabla de "sigue en ubuntu-latest" reescrita con lo que verifiqué por `grep` directo (no por las tablas de cada `CLAUDE.md`, que estaban desactualizadas en varios repos). `v4` pasa de `v4.6.0` a `v4.7.0` (`65812d6`): `shared-commitlint.yml` ahora exime a los commits de `dependabot[bot]` del límite de largo de cabecera, igual que ya hacía `shared-pr-title.yml`. terracore-page ya no llama `shared-commitlint.yml` desde una rama, sino desde `@v4`. |
-| `dev-agent-2026-09-25.md` | Versión vigente `v4.7.0`; el input `runner-label` ya no dice "ningún caller lo pasa hoy", los 8 lo pasan; agregada la fila `v4.7.0` a la tabla de versionado. |
-| `context-2026-09-25.md` | La afirmación "todos corren en `ubuntu-latest`" para luminaw-page y blog-w ya no es cierta: los 9 workflows de ambos repos corren en el runner efímero desde el 2026-09-25 (PR #16/#17 luminaw-page, #23/#24 blog-w). |
-| `status-2026-09-25.md` | Actividad del ciclo (commits y PRs de los 9 repos fuente), tags de `agents` hasta `v4.7.0`, dos hallazgos resueltos (versión en README/CONTRIBUTING.md de agents; `commit-lint.yml` de terracore-page apuntando a una rama) y un hallazgo nuevo (sección de ejemplo del README de agents describe la adopción de runners efímeros como parcial, ya no lo es). |
-| `roadmap-2026-09-25.md` | Dos filas nuevas en "Hecho": migración a runners efímeros y exención de Dependabot en commitlint. |
+| `status` | Reemplazada la tabla de actividad por el rango real desde el último sync (solo terracore-back, terracore-front y agents tuvieron commits nuevos). Nuevos hallazgos (ver abajo), fila "Resuelto", tags de `agents` y pie de página |
+| `git-flow` | `promote-dev-to-stg.yml` ahora mergea `dev -> stg` con merge commit por defecto (antes squash), con la razón verificada en el propio commit de `agents`. Versión vigente actualizada a `v4.11.0` |
+| `dev-agent` | Versión vigente `v4.11.0` (`a4957ca`); tabla "Versionado" con las filas `v4.8.0` a `v4.11.0`; referencias cruzadas a `git-flow` actualizadas |
+| `roadmap` | Nueva fila en "Hecho" para el cambio de `merge-method` de `agents` (`v4.11.0`) |
+| `context` | Sin cambios de contenido propio; solo se corrigieron dos referencias cruzadas a `git-flow` (nombre de archivo renombrado) y el pie de página |
 
-## Sin cambios
+## Docs sin cambios
 
-`secrets-organizacion-2026-09-24.md`: ningún workflow cambiado en este ciclo agrega, quita o referencia un secret distinto a los ya documentados. No se tocó.
+`product`, `secrets-organizacion`: ningún commit de este rango tocó `luminaw-page`, `blog-w` ni nada relacionado con secrets de organización.
 
-## Desincronizaciones encontradas y corregidas
+## Desincronizaciones encontradas
 
 | Doc | Qué decía | Qué dice el repo | Acción |
 |---|---|---|---|
-| `git-flow` | Runners efímeros solo en terracore-back, terracore-front y un caller de prueba de terracore-page | Los 8 repos de código los usan en (casi) todos sus callers y en `ci.yml` | Reescrita la sección "Runners" con la lista verificada de lo que sigue en `ubuntu-latest` |
-| `git-flow` / `dev-agent` | `v4` apunta a `v4.6.0` (`ff97ba2`) | Los tags muestran `v4` = `v4.7.0` = `65812d6` | Actualizado en ambos docs |
-| `git-flow` | terracore-page llama `shared-commitlint.yml@feat/self-hosted-runner-support` | Ahora llama `@v4` (PR #115) | Quitada la nota de excepción |
-| `status` | agents README/CONTRIBUTING.md decían "`v4` apunta a `v4.5.0`" | Corregido en agents#22 a `v4.7.0` | Movido de "hallazgos abiertos" a "resuelto" |
+| `git-flow` / `dev-agent` (antes de este sync) | "`v4` apunta a `v4.7.0` (`65812d6`)" | El tag `v4` de `agents` apunta hoy a `a4957ca` (`v4.11.0`): el commit `164eae8` ("merge promotions with a merge commit by default") se mergeó a `main` con merge commit y se tagueó `v4.11.0` | Corregido en `git-flow-2026-09-26.md` y `dev-agent-2026-09-26.md` |
 
-## Inconsistencias en los repos (solo reporte, no se editó código fuente)
+## Inconsistencias en los repos (solo reporte, no se editan)
 
-- **agents/README.md**: sigue diciendo que el gitleaks de terracore-front usa el runner `["self-hosted", "build", "terracore-front"]`; el workflow real usa `["self-hosted", "build", "lumina-w"]`. No corregido en este ciclo (no era parte del diff).
-- **agents/README.md**: la sección de ejemplo (líneas ~76-94) sigue describiendo a terracore-page llamando `shared-commitlint.yml` desde la rama `feat/self-hosted-runner-support` y la adopción de runners efímeros como algo parcial (solo terracore-back/front). Ambas cosas cambiaron el 2026-09-25 y el README de agents no se actualizó en ese punto.
-- Las inconsistencias ya reportadas en ciclos anteriores sobre `.commitlintrc.json` (terracore-back vs. el resto) y el tipo de rama `feat` vs. `feature` en terracore-front siguen abiertas; no cambiaron en este ciclo.
+1. **`agents/README.md`** (rama `main`, no se edita: es fuente, no doc gestionado) sigue diciendo en su encabezado y en "Versioning" que "`v4` apunta a `v4.7.0`" y su tabla de tags termina en `v4.7.0`. En realidad existen además `v4.8.0`, `v4.9.0` y `v4.10.0` (las tres sobre el mismo commit `c711dae`, sin contenido propio: no hay diferencia de archivos entre `v4.7.0` y ese commit más allá de la corrección de docs que ya llevaba `v4.7.0`) y `v4.11.0` (`a4957ca`, con el cambio real de `merge-method`). Ninguna de las cuatro está documentada en el README de `agents`.
+2. **`terracore-front`**: varios commits mergeados a `dev` usan el scope `billing` (`41ce265`, `18349a4`, `ee17895`, `337ae60`, entre otros), pero el `.commitlintrc.json` local del repo no incluye `billing` en `scope-enum` (las mismas 14 scopes que documenta `git-flow`), y tanto `commit-lint.yml` como `pr-title.yml` corren contra ese mismo archivo sin overrides. No se pudo verificar en este sync si el check de commitlint corrió y falló sin bloquear el automerge, o si simplemente no es un check requerido.
+3. Reconfirmado (sin cambios este rango): `terracore-front` lista `feat` como tipo de rama en su `CLAUDE.md` cuando la sección dice ser idéntica en los 8 repos; `terracore-back` extiende `@lumina-w/dev-standards/commitlint` en vez de la copia local que usan los otros 7.
 
 ## Dudas para la usuaria
 
-Ninguna.
+- El hallazgo de `billing` como scope no documentado en `terracore-front` (punto 2 arriba): ¿el check de commitlint no es un check requerido para el automerge a `dev`, o falló y se mergeó igual? No se pudo verificar con las herramientas de solo lectura de este sync (requeriría `gh api` sobre checks del PR).
+- Los tags `v4.8.0` a `v4.10.0` de `agents` (punto 1 arriba) no aportan contenido nuevo frente a `v4.7.0`: ¿fueron un error de tageo, o falta actualizar el README de `agents` para explicar qué llevan?
 
 ---
-*Sincronizado: 2026-09-25 | Commits revisados: agents c711dae, blog-w 1d11dd6, luminaw-page 5f46c61, terracore-back d2056df, terracore-front 2fc9c65, terracore-page a5e37fe, okroot-back daa56e5, okroot-front 8611039, okroot-page 765d773*
+*Sincronizado: 2026-09-26 | Commits revisados: terracore-back a51ef5e, terracore-front 1171c65, agents a4957ca*
 
 ## Generado por script
 
 - Modo: incremental
-- Docs asignados a Claude: context, status, roadmap, git-flow, secrets-organizacion, dev-agent
-- Docs generados por script: changelog-2026-09-25.md
+- Docs asignados a Claude: context, status, roadmap, product, git-flow, secrets-organizacion, dev-agent
+- Docs generados por script: changelog-2026-09-26.md

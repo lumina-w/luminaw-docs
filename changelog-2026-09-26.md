@@ -1,7 +1,51 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-09-25
+> Última actualización: 2026-09-26
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-09-26
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #211 | test(api): cover crops search matching code, variety and note |
+| terracore-back | #210 | fix(security): block readonly role on export endpoints |
+| terracore-back | #209 | fix(security): harden tenant resolution, logout, billing and sync stock |
+| terracore-back | #208 | docs(docs): sync api reference with the remediated endpoints |
+| terracore-back | #207 | fix(api): validate and scope offline sync like the rest api |
+| terracore-back | #205 | fix(api): return 400 on duplicate facility names |
+| terracore-back | #198 | fix(api): scope finance summary to user facilities |
+| terracore-back | - | test(tests): build test passwords by parts for gitleaks |
+| terracore-back | - | fix(api): scope animal bulk-delete and health history |
+| terracore-back | - | fix(api): return real unread count and restrict global feed |
+| terracore-back | - | fix(api): return 400 on duplicate crop code updates |
+| terracore-back | #197 | feat(billing): include card brand and last four in billing status |
+| terracore-back | - | fix(auth): restrict user listing and handle inactive tenants |
+| terracore-back | - | fix(api): expose tool costs and audit supply quantity changes |
+| terracore-back | - | fix(api): expose vaccine treatment cost and fix applied_at offset |
+| terracore-back | - | fix(api): scope production bulk-delete to permitted facilities |
+| terracore-front | #179 | fix(ui): drop admin export bypass in produccion-page |
+| terracore-front | #177 | fix(ui): show supply/tool facility, allow decimals, gate exports |
+| terracore-front | #178 | fix(ui): map animal facility and route admin export via backend |
+| terracore-front | #176 | feat(ui): add CSV import for Salud Animal vaccine records |
+| terracore-front | #175 | feat(ui): wire up notification delete action |
+| terracore-front | #174 | feat(ui): add remove card and full payment history |
+| terracore-front | #173 | fix(ui): move crop list search/type/status filters to the backend |
+| terracore-front | #172 | fix(ui): show batch facility name in production table |
+| terracore-front | #171 | fix(core): send offline stock adjustments relative to a base |
+| terracore-front | #168 | fix(core): page offline pulls and send record versions on push |
+| terracore-front | #169 | fix(auth): keep rotated refresh tokens and fix password flows |
+| terracore-front | #167 | fix(ui): open facilities to semilla within its plan limit |
+| terracore-front | #165 | fix(ui): keep batch costs on edit and use atomic stock discount |
+| terracore-front | #159 | fix(ui): flag finance lines that are not computed yet |
+| terracore-front | #158 | fix(ui): scope dashboard activity and supply charts to the facility |
+| terracore-front | - | fix(ui): align crop import results and add crop export |
+| terracore-front | - | fix(ui): stop double stock discount on vaccine records |
+| terracore-front | - | fix(ui): apply animal list filters to the offline store |
+| terracore-front | - | fix(ui): sync supply stock from api responses |
+| terracore-front | - | fix(billing): render payment amounts and plan colors from the api |
+| terracore-front | - | fix(ui): map every backend notification type and metadata key |
+| terracore-front | #156 | fix(ui): stop queuing rejected writes and surface field errors |
+| agents | - | ci(ci): merge promotions with a merge commit by default |
 
 ## 2026-09-25
 
