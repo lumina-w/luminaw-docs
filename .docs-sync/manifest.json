@@ -1,47 +1,47 @@
 {
   "blog-w": {
     "branch": "dev",
-    "sha": "1d11dd67090fa8b018a5115225b5f7ba5d2917e5",
+    "sha": "c1dfb1d4947959844b3d050cb62267577ba91065",
     "previous_sha": "1d11dd67090fa8b018a5115225b5f7ba5d2917e5"
   },
   "luminaw-page": {
     "branch": "dev",
-    "sha": "5f46c6185894347609bfbee726b2c5ff22eb33d6",
+    "sha": "72e48c8544f08a269e529a9654ef0acab7245c9c",
     "previous_sha": "5f46c6185894347609bfbee726b2c5ff22eb33d6"
   },
   "terracore-back": {
     "branch": "dev",
-    "sha": "a51ef5e0d73f235b6353dfacad8cc7322effde89",
-    "previous_sha": "d2056df52c0a502a324389ec18de17a890924f28"
+    "sha": "5545dc2a07d1a4bdfe75726eb6fc8c3b9ac91f38",
+    "previous_sha": "a51ef5e0d73f235b6353dfacad8cc7322effde89"
   },
   "terracore-front": {
     "branch": "dev",
-    "sha": "1171c6597ac38e1ce6d647f03a421ecddf5b37d5",
-    "previous_sha": "2fc9c6554e198d22135a5ba9159e3370f332425b"
+    "sha": "082ad59aa91e6076c25cd5434b0dabb95aafec81",
+    "previous_sha": "1171c6597ac38e1ce6d647f03a421ecddf5b37d5"
   },
   "terracore-page": {
     "branch": "dev",
-    "sha": "a5e37fef1413aa6f7b5b936f417fbb16e7a05c92",
+    "sha": "7a19f96d40cc59be503c0f35e3fa02fc4ca5ee8d",
     "previous_sha": "a5e37fef1413aa6f7b5b936f417fbb16e7a05c92"
   },
   "okroot-back": {
     "branch": "dev",
-    "sha": "daa56e5405e2354a81a4118a096434cd142e69d4",
+    "sha": "d7cc29f16bf2e775cde5c5e17e73c4e0d30e855b",
     "previous_sha": "daa56e5405e2354a81a4118a096434cd142e69d4"
   },
   "okroot-front": {
     "branch": "dev",
-    "sha": "861103906e7a0232b78ddd41e2efe52cef397fcd",
+    "sha": "392f1db9891472f2a4b22ace1a229d9bd6b64d23",
     "previous_sha": "861103906e7a0232b78ddd41e2efe52cef397fcd"
   },
   "okroot-page": {
     "branch": "dev",
-    "sha": "765d77307941177f7a6fa03f4f6ddf1da153fb30",
+    "sha": "f19c37754f7bafc337fe924bc0e02ba63868ee6d",
     "previous_sha": "765d77307941177f7a6fa03f4f6ddf1da153fb30"
   },
   "agents": {
     "branch": "main",
-    "sha": "a4957cafe88316fb15ef533d7a2cbdec23eac71c",
-    "previous_sha": "c711dae549c68ef2e3ccefd373f2a72df260e482"
+    "sha": "e6c9176b75bdab540ea0af0d8a69d0daf3d65d12",
+    "previous_sha": "a4957cafe88316fb15ef533d7a2cbdec23eac71c"
   }
 }
