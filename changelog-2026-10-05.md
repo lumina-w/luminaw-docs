@@ -1,7 +1,19 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-04
+> Última actualización: 2026-10-05
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-10-05
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #260 | docs(docs): list stale retry docstring as pending |
+| terracore-back | - | 1 actualizaciones de dependencias |
+| terracore-front | - | 2 actualizaciones de dependencias |
+| terracore-page | #131 | fix(ui): align landing copy with what the product does |
+| terracore-page | #134 | docs(docs): refresh readme date and checkpoint |
+| terracore-page | - | 2 actualizaciones de dependencias |
+| agents | - | docs(docs): add roadmap with docs folder support for docs-sync |
 
 ## 2026-10-04
 
