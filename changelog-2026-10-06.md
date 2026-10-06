@@ -1,7 +1,20 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-05
+> Última actualización: 2026-10-06
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-10-06
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #266 | fix(auth): normalize email case across signup, login and recovery |
+| terracore-back | #265 | fix(deploy): allow Wompi in CSP, answer 429 JSON, restore real IP |
+| terracore-back | #264 | fix(security): scope vaccine supply_used to live permitted supplies |
+| terracore-back | #263 | fix(billing): charge a tenant at most once per day |
+| terracore-front | #229 | fix(core): report dropped offline edits and warn on account switch |
+| terracore-front | #228 | fix(ui): suggest animal and crop codes past every taken code |
+| terracore-front | #227 | fix(auth): clear login limit message, lowercase emails, confirm path |
+| terracore-front | #226 | fix(billing): keep subscription screen reachable behind blocked states |
 
 ## 2026-10-05
 

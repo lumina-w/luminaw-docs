@@ -11,18 +11,18 @@
   },
   "terracore-back": {
     "branch": "dev",
-    "sha": "ec4f3b3f69231d34b26fc6eb6fdf59045f7165fe",
-    "previous_sha": "5545dc2a07d1a4bdfe75726eb6fc8c3b9ac91f38"
+    "sha": "c91615c1c9221baf2207f70fb37f3229a3adc94d",
+    "previous_sha": "ec4f3b3f69231d34b26fc6eb6fdf59045f7165fe"
   },
   "terracore-front": {
     "branch": "dev",
-    "sha": "86764c4452cd940c9626f0b8a6ac7baf2c95c750",
-    "previous_sha": "082ad59aa91e6076c25cd5434b0dabb95aafec81"
+    "sha": "a047733bf387f4d1a34ab8b924b0faef1c3be6df",
+    "previous_sha": "86764c4452cd940c9626f0b8a6ac7baf2c95c750"
   },
   "terracore-page": {
     "branch": "dev",
     "sha": "660e8d360f5a02282766e6e12a74ddffbd31ff81",
-    "previous_sha": "7a19f96d40cc59be503c0f35e3fa02fc4ca5ee8d"
+    "previous_sha": "660e8d360f5a02282766e6e12a74ddffbd31ff81"
   },
   "okroot-back": {
     "branch": "dev",
@@ -42,6 +42,6 @@
   "agents": {
     "branch": "main",
     "sha": "4b560c5d4372d6f621f15db827a6ce793fda6e0e",
-    "previous_sha": "e6c9176b75bdab540ea0af0d8a69d0daf3d65d12"
+    "previous_sha": "4b560c5d4372d6f621f15db827a6ce793fda6e0e"
   }
 }
