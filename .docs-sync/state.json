@@ -10,11 +10,11 @@
     },
     "terracore-back": {
       "branch": "dev",
-      "sha": "c91615c1c9221baf2207f70fb37f3229a3adc94d"
+      "sha": "6d3420acfd598e230bc15788fb460177de56569f"
     },
     "terracore-front": {
       "branch": "dev",
-      "sha": "a047733bf387f4d1a34ab8b924b0faef1c3be6df"
+      "sha": "be52932de2cfc198b4540ab21fc5cd196b8cbe2b"
     },
     "terracore-page": {
       "branch": "dev",

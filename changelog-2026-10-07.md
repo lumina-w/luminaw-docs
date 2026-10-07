@@ -1,7 +1,20 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-06
+> Última actualización: 2026-10-07
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-10-07
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #269 | feat(api): add basic finance for the semilla plan |
+| terracore-back | #270 | fix(auth): let accounts without a password set the first one |
+| terracore-back | #267 | fix(auth): make user invite atomic and hide Google placeholder farm name |
+| terracore-front | #233 | fix(ui): keep invite form open with the server error on failure |
+| terracore-front | #234 | fix(ui): drop sample placeholder from company name field |
+| terracore-front | #235 | feat(ui): semilla basic finance, required fields and decimal quantities |
+| terracore-front | #232 | fix(auth): let google accounts create their first password |
+| terracore-front | #231 | fix(ui): show profile document type and number in two columns |
 
 ## 2026-10-06
 
