@@ -1,7 +1,14 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-07
+> Última actualización: 2026-10-09
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-10-09
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #272 | feat(api): admin-only phone and position, own email editable |
+| terracore-front | #237 | feat(ui): let any role edit own email in the profile modal |
 
 ## 2026-10-07
 

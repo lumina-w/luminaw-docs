@@ -11,13 +11,13 @@
   },
   "terracore-back": {
     "branch": "dev",
-    "sha": "6d3420acfd598e230bc15788fb460177de56569f",
-    "previous_sha": "c91615c1c9221baf2207f70fb37f3229a3adc94d"
+    "sha": "c9d858f503b2ad8d1df216a639eaf61c5f562a67",
+    "previous_sha": "6d3420acfd598e230bc15788fb460177de56569f"
   },
   "terracore-front": {
     "branch": "dev",
-    "sha": "be52932de2cfc198b4540ab21fc5cd196b8cbe2b",
-    "previous_sha": "a047733bf387f4d1a34ab8b924b0faef1c3be6df"
+    "sha": "dcf0e92f01219fe915fb8deea2d2d7253e9ede96",
+    "previous_sha": "be52932de2cfc198b4540ab21fc5cd196b8cbe2b"
   },
   "terracore-page": {
     "branch": "dev",
