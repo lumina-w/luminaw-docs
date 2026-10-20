@@ -1,7 +1,13 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-09
+> Última actualización: 2026-10-20
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-10-20
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-front | #243 | docs(docs): date the roadmap file and add 3 Later items |
 
 ## 2026-10-09
 
