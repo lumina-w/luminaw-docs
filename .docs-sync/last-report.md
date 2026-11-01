@@ -1,4 +1,4 @@
-# Sync 2026-10-25
+# Sync 2026-11-01
 
 Claude corrió pero no escribió este reporte. Revisa el log del job y el diff de este sync para ver qué docs cambió.
 
