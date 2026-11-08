@@ -1,6 +1,6 @@
-# Sync 2026-11-01
+# Sync 2026-11-08 (full)
 
-Claude corrió pero no escribió este reporte. Revisa el log del job y el diff de este sync para ver qué docs cambió.
+Auditoría en curso. Sin commits nuevos en los repos fuente desde el último sync.
 
 ## Generado por script
 
