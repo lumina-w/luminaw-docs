@@ -1,7 +1,28 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-10-20
+> Última actualización: 2026-11-11
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-11-11
+
+| Repo | PR | Cambio |
+|---|---|---|
+| blog-w | #82 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| luminaw-page | #35 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| luminaw-page | #34 | docs(docs): add pending task to sync leads.sql with live schema |
+| terracore-back | #278 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| terracore-back | - | 1 actualizaciones de dependencias |
+| terracore-front | #246 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| terracore-page | #146 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| terracore-page | - | 1 actualizaciones de dependencias |
+| okroot-back | #60 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| okroot-front | #69 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| okroot-page | #46 | docs(docs): sync shared git flow text from dev-standards 0.6.2 |
+| okroot-page | #45 | docs(docs): add pending task to sync leads.sql with live schema |
+| agents | - | fix(ci): allow auto-merge in the repos that repo-sync manages |
+| agents | - | feat(ci): set the default branch and extra checks in repo-sync |
+| agents | - | ci(ci): manage the four kairo repos in repo-sync |
+| agents | - | fix(ci): install missing postgresql version in start-postgres |
 
 ## 2026-10-20
 
