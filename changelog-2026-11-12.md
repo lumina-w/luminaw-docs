@@ -1,7 +1,15 @@
 # Lúmina W - Changelog
 
-> Última actualización: 2026-11-11
+> Última actualización: 2026-11-12
 > Generado por el sync desde `git log` de la rama de cada repo fuente.
+
+## 2026-11-12
+
+| Repo | PR | Cambio |
+|---|---|---|
+| terracore-back | #282 | fix(security): close the high priority findings of the code review |
+| terracore-back | #281 | fix(security): keep a restricted user scoped after last facility removal |
+| terracore-front | #249 | fix(security): close the high priority findings of the code review |
 
 ## 2026-11-11
 

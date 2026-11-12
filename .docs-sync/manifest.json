@@ -2,46 +2,46 @@
   "blog-w": {
     "branch": "dev",
     "sha": "dd78b0987d624d100a80bc4be50980787141be11",
-    "previous_sha": "c1dfb1d4947959844b3d050cb62267577ba91065"
+    "previous_sha": "dd78b0987d624d100a80bc4be50980787141be11"
   },
   "luminaw-page": {
     "branch": "dev",
     "sha": "552aafe8c4bd2df8476f8615f280387f49a52d10",
-    "previous_sha": "72e48c8544f08a269e529a9654ef0acab7245c9c"
+    "previous_sha": "552aafe8c4bd2df8476f8615f280387f49a52d10"
   },
   "terracore-back": {
     "branch": "dev",
-    "sha": "f31d7218449b9a30c440c8eef014a2b649100e36",
-    "previous_sha": "c9d858f503b2ad8d1df216a639eaf61c5f562a67"
+    "sha": "d2016a91fe668f76fd1f7ac8cfe44a62e3b76308",
+    "previous_sha": "f31d7218449b9a30c440c8eef014a2b649100e36"
   },
   "terracore-front": {
     "branch": "dev",
-    "sha": "8fd17c7efe92a985fc6e87bbc81faecb072e0a5b",
-    "previous_sha": "0d95aa35347373f806aa5751b6964761ba2319da"
+    "sha": "145946f50432c27d7a9f05f2c4c7be4b90bdb471",
+    "previous_sha": "8fd17c7efe92a985fc6e87bbc81faecb072e0a5b"
   },
   "terracore-page": {
     "branch": "dev",
     "sha": "4c19347c8c16a22e40beb8a7f55d712f82d2b0b9",
-    "previous_sha": "660e8d360f5a02282766e6e12a74ddffbd31ff81"
+    "previous_sha": "4c19347c8c16a22e40beb8a7f55d712f82d2b0b9"
   },
   "okroot-back": {
     "branch": "dev",
     "sha": "e204f9722db943f76af434f119b53ca8a03e09d5",
-    "previous_sha": "d7cc29f16bf2e775cde5c5e17e73c4e0d30e855b"
+    "previous_sha": "e204f9722db943f76af434f119b53ca8a03e09d5"
   },
   "okroot-front": {
     "branch": "dev",
     "sha": "f919380ca24290b0a69b06c8146fbf2a6fe01c6b",
-    "previous_sha": "392f1db9891472f2a4b22ace1a229d9bd6b64d23"
+    "previous_sha": "f919380ca24290b0a69b06c8146fbf2a6fe01c6b"
   },
   "okroot-page": {
     "branch": "dev",
     "sha": "e3524ada4fe50f1855136e5dc05b546c411e4a9f",
-    "previous_sha": "f19c37754f7bafc337fe924bc0e02ba63868ee6d"
+    "previous_sha": "e3524ada4fe50f1855136e5dc05b546c411e4a9f"
   },
   "agents": {
     "branch": "main",
     "sha": "3a3aeac9521130390dcd4908b66e57088803d01d",
-    "previous_sha": "4b560c5d4372d6f621f15db827a6ce793fda6e0e"
+    "previous_sha": "3a3aeac9521130390dcd4908b66e57088803d01d"
   }
 }
