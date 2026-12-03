@@ -2,8 +2,8 @@ name: Docs daily sync
 
 on:
   schedule:
-    # 06:00 America/Bogota (UTC-5, sin horario de verano). GitHub cron corre en UTC.
-    - cron: "0 11 * * *"
+    # 06:40 America/Bogota (UTC-5). Escalonado entre repos de docs para no correr auditorías a la vez.
+    - cron: "40 11 * * *"
   workflow_dispatch:
     inputs:
       force:

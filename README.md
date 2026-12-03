@@ -3,7 +3,7 @@
 Documentación oficial del proyecto Lúmina W. Fuente de verdad: la rama indicada por repo (por defecto `dev`) de los repos listados en `docs-sync.config.yml`.
 
 - Un archivo vigente por tipo, nombrado `<tipo>-YYYY-MM-DD.md` (fecha de la última actualización real).
-- Se actualiza cada día a las 06:00 (America/Bogota) con `.github/workflows/docs-daily-sync.yml`, que llama al workflow reutilizable `lumina-w/agents/.github/workflows/docs-sync.yml@v4`.
+- Se actualiza cada día a las 06:40 (America/Bogota), escalonado entre repos de documentación, con `.github/workflows/docs-daily-sync.yml`, que llama al workflow reutilizable `lumina-w/agents/.github/workflows/docs-sync.yml@v4`.
 - Config del proyecto: `docs-sync.config.yml`. Estado del último sync: `.docs-sync/state.json`. Último reporte: `.docs-sync/last-report.md`.
 - `.docs-sync/state.json` no fija ninguna versión: guarda el último commit leído de cada repo fuente (por ejemplo `agents` en `main`) y el sync lo actualiza en cada corrida. La versión del workflow la fija `@v4` en `docs-daily-sync.yml`.
 - `business-model` es protegido: el job nunca lo crea ni lo edita. Se escribe a mano.
